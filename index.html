@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Baba & Ammu ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+    <h1 class="glow">To Baba & Ammu 💖</h1>
+
+    <h2 class="nickname">• Baba • Ammu</h2>
+
+    <p class="message">
+        Happy Valentine’s Day Abbu & Ammu ❤️✨ <br>
+আপনাদের দোয়া, ভালোবাসা আর সাপোর্ট আমার জন্য অনেক বড় পাওয়া।
+আল্লাহ আপনাদের সব সময় সুস্থ ও সুখী রাখুক। অনেক সম্মান ও ভালোবাসা রইলো।
+ ❤️ <br><br>
+    </p>
+
+    <button onclick="showLove()">💌💌💌💌💌</button>
+
+    <div id="hidden">
+        <p class="hidden-message">
+            আমি এবং আনিকা আপনাদের অনেক ভালোবাসি ❤️
+            আমাদের জন্য দোয়া করবেন।
+        </p>
+    </div>
+</div>
+
+<script>
+function showLove(){
+    document.getElementById("hidden").style.display="block";
+}
+
+/* floating hearts */
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="❤";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*25+15)+"px";
+    heart.style.animationDuration=(Math.random()*3+4)+"s";
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{heart.remove();},7000);
+}
+setInterval(createHeart,350);
+</script>
+
+</body>
+</html>
